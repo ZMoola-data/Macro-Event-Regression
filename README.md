@@ -20,3 +20,8 @@ Visualising the data via faceted `ggplot2` scatter plots confirmed a completely 
 * **SQL:** Feature Engineering, Categorical Binning (`CASE WHEN`), Relational Database Management.
 * **R:** Multiple Linear Regression, P-Value & R-Squared Interpretation, `ggplot2` Faceted Visualisation.
 * **Quantitative Research:** Hypothesis testing, Null Hypothesis validation, Model evaluation.
+
+## How to Run Locally
+1. Execute the `.sql` script in a PostgreSQL environment to build the tables and engineer the categorical features.
+2. Open `macro_regression_model.R` in RStudio.
+3. Update the database password and execute the script. The console will output the statistical regression summary, and the plot window will render the flat linear trendlines confirming the null hypothesis.
